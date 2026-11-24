@@ -168,7 +168,7 @@ This example shows a custom implementation in a single technical workflow.
 >
 >We strongly recommend that you test and validate this package in a non-production environment.
 
-Download the [sample package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) and install it. [Learn more](../../platform/using/working-with-data-packages.md#importing-packages).
+Download the [sample package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) and install it. [Learn more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (Campaign v8 documentation).
 
 After you have installed the package, you can access the workflow from the folder that contains the out-of-the-box technical workflows in your instance:
 
