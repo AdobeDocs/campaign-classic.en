@@ -4,7 +4,6 @@ title: About custom recipient table
 description: About custom recipient table
 feature: Configuration, Custom Resources
 role: User, Developer
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 exl-id: d8cea496-b3f3-420a-bf6e-b7cbb321b30d
 TQID: 'https://experienceleague.adobe.com/Okjz7RRmzZCTCBNbBqR1nHDq7ML8WjrJrs1XR0aDZSE'
 product_v2:
@@ -35,63 +34,25 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 ---
+
 # Use a custom recipient table{#about-custom-recipient-table}
 
-This section details the principles for using a custom (or external) recipient table.
+Adobe Campaign offers a built-in recipient table to which out-of-the-box functions and processes are linked. If this table does not fit your data model, you can use a custom (or external) recipient table, which lets Campaign process data from an external database as a set of profiles for deliveries.
 
-By default, Adobe Campaign offers a built-in recipient table to which out-of-the-box functions and processes are linked. The built-in recipient table has a number of predefined fields and tables that can be easily extended using an extension table.
+>[!NOTE]
+>
+>As part of the transition from Campaign v7 to v8, the Campaign Classic documentation set has been streamlined and reorganized. Common features are now available exclusively in the Campaign v8 documentation set. This page lists the pages that describe how to use a custom recipient table.
+>
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
-If this extension method offers good flexibility to extend a table, it does not allow the number of fields or links in it to be reduced. Using a non-standard table, or 'external recipient table', allows for a greater flexibility but requires certain precautions when implementing it.
+## Use a custom recipient table in the Campaign v8 documentation {#v8-documentation}
 
-This functionality allows Adobe Campaign to process data from an external database: this data will be used as a set of profiles for deliveries. Implementing this process involves several precisions that may be relevant according to the client's needs. Such as:
-
-* No update stream to and from the Adobe Campaign database: data from this table can be updated directly via the database engine that hosts it.
-* No changes in the processes operating on the existing database.
-* Using a profile database with a non-standard structure: possibility of delivering to profiles saved in various tables with various structures, using a single instance.
-* No changes or maintenance required when updating the Adobe Campaign database.
-* The built-in recipient table is useless if you do not need most of the table fields or if the database template is not centered on the recipients.
-* In order to be efficient, a table with few fields is needed if you have a significant number of profiles. The built-in recipient table has too many fields for this specific case.
-
-This section describes the key points that let you map existing tables in Adobe Campaign and the configuration to apply to execute deliveries based on any table. Finally, it describes how to provide users with querying interfaces as practical as those available with the built-in recipient table. To understand the material presented in this section, good knowledge of the principles of screen and schema design is required.
-
-## Recommendations and limitations {#recommendations-and-limitations}
-
-Using a custom recipient table has the following limitations:
-
-* Adobe Campaign does not support multiple recipient schemas, know as targeting schemas, linked to the same broadlog and/or trackinglog schemas. This can otherwise lead to anomalies in data reconciliation afterwards.
- 
-  The graphic below details the required relational structure for each custom recipient schema:
-  ![](assets/custom_recipient_limitation.png)
-
-  We recommend:
-
-  * Dedicating the **[!UICONTROL nms:BroadLogRcp]** and **[!UICONTROL nms:TrackingLogRcp]** schemas to the out-of-the-box **[!UICONTROL nms:Recipientschema]**. Those two log tables should not be linked to any additional custom recipient table.
-  * Defining dedicated custom broadlog and trackinglog schemas for each new custom recipient schema. This can be automatically done when setting up the target mapping, see [Target mapping](../../configuration/using/target-mapping.md).
-
-* You cannot use the standard **[!UICONTROL Services and Subscriptions]** offered in the product.
-
-  This means the overall operation detailed in [this section](../../delivery/using/managing-subscriptions.md) is not applicable.
-
-* The link with the **[!UICONTROL visitor]** table does not work.
-
-  Thus, to use the **[!UICONTROL Social Marketing]** module you must configure the storage step to reference the correct table.
-
-  Similarly, when using referral functions, the standard initial message transfer template must be adapted.
-
-* You cannot manually add profiles in a list.
-
-  Therefore, the procedure detailed in [this section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/create-audiences){target="_blank"} (Campaign v8 documentation) is not applicable without an additional configuration.
-
-  >[!NOTE]
-  >
-  >You can still create recipient lists using workflows. For more on this, refer to [Creating a profile list with a workflow](../../configuration/using/creating-a-profile-list-with-a-workflow.md).
-
-We also recommend checking the default values used in the different out-of-the-box configurations: depending on the functionalities used, several adaptations must be carried out.
-
-For example:
-
-* Certain standard reports, particularly those offered by **Interaction** and the **Mobile Applications** must be redeveloped. Refer to the [Managing reports](../../configuration/using/managing-reports.md) section.
-* The default configurations for certain workflow activities reference the standard recipients table (**[!UICONTROL nms:recipient]**): these configurations must be changed when used for an external recipients table. Refer to the [Managing workflows](../../configuration/using/managing-workflows.md) section.
-* The standard **[!UICONTROL Unsubscription link]** personalization block must be adapted.
-* The target mapping of the standard delivery templates must be modified.
-* V4 forms are not compatible for use with an external recipients table: you must use web applications.
+* [Use a custom recipient table](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (Campaign v8 documentation): principles, benefits, recommendations and limitations.
+* [Schema characteristics](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (Campaign v8 documentation): the schemas required for a custom recipient table.
+* [Target mapping](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (Campaign v8 documentation): create the schemas linked to the custom table and the target mapping.
+* [Configuring the interface](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (Campaign v8 documentation): configure the console to work with the custom table.
+* [Seed addresses](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} (Campaign v8 documentation): use seed addresses with a custom table.
+* [Create filters](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} (Campaign v8 documentation): create predefined filters for the custom table.
+* [Create a profile list with a workflow](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} (Campaign v8 documentation): create lists with a targeting workflow.
+* [Manage workflows](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} (Campaign v8 documentation): base your workflows on the custom table.
+* [Manage reports](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} (Campaign v8 documentation): adapt the reports that rely on the default recipient table.

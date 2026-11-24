@@ -369,7 +369,7 @@ To preserve tracking data, you must export it from Adobe Campaign to your inform
 
 >[!IMPORTANT]
 >
->The following example focuses on the out-of-the-box `nms:Recipient` schema, which is the default profile schema. If you use additional custom target mappings that are attached to custom profiles, we recommend that you extend this export strategy to all the custom logs tables. [Read more](../../configuration/using/target-mapping.md).
+>The following example focuses on the out-of-the-box `nms:Recipient` schema, which is the default profile schema. If you use additional custom target mappings that are attached to custom profiles, we recommend that you extend this export strategy to all the custom logs tables. [Read more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (Campaign v8 documentation).
 
 ##### Principle
 
