@@ -125,7 +125,7 @@ This section lists features and capabilities that have been removed from Campaig
   <tr>
   <td>OAuth Authentication (OAuth and JWT)<br></td>
   <td><p> Triggers integration authentication originally based on OAuth authentication setup to access pipeline has now been changed and moved to Adobe I/O. This authentication mode had been deprecated with Campaign 20.3 release.<p>
-  <p>If you were using Triggers integration, learn how to adapt your implementation <a href="../../integrations/using/about-triggers.md#implement">in this page</a>.</p> 
+  <p>If you were using Triggers integration, learn how to adapt your implementation <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">in this page</a> (Campaign v8 documentation).</p> 
   <p>For more information on OAuth Authentication depreciation, refer to this <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">page</a></p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
@@ -139,7 +139,7 @@ This section lists features and capabilities that have been removed from Campaig
   </tr>
   <tr>
   <td>Demdex domain<br></td>
-  <td><p> Starting Campaign 21.1.3 release, the demdex domain used to import and export audiences to Adobe CX Enterprise is no longer available. <a href="../../integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md">Learn more</a></p> 
+  <td><p> Starting Campaign 21.1.3 release, the demdex domain used to import and export audiences to Adobe CX Enterprise is no longer available. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Learn more</a> (Campaign v8 documentation)</p> 
   </td>
   </tr>
    <tr> 

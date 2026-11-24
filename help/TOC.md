@@ -387,12 +387,6 @@ nudge: false
 + Integrate with [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
      + [Get started with Campaign integrations](integrations/using/about-campaign-integrations.md)
      + [Create your Adobe technical account](integrations/using/oauth-technical-account.md)
-     + Adobe Experience Cloud Triggers {#experience-triggers}
-          + [Work with [!DNL Experience Cloud Triggers]](integrations/using/about-triggers.md)
-          + [Configure pipeline](integrations/using/configuring-pipeline.md)
-          + [Configure events for custom implementation](integrations/using/events.md)
-          + [Pipeline monitoring](integrations/using/pipeline-monitoring.md)
-          + [Pipeline troubleshooting](integrations/using/pipeline-troubleshooting.md)
      + Adobe Experience Platform Sources and Destinations {#aep-sources-destinations}
           + [Work with Sources and Destinations](integrations/using/get-started-sources-destinations.md)
           + [Ingest Adobe Experience Platform audiences into Campaign](integrations/using/ingest-aep-data.md)
@@ -400,20 +394,7 @@ nudge: false
      + Adobe Analytics Connector{#analytics-connector}
           + [Get started with Adobe Analytics Connector](integrations/using/gs-aa.md)
           + [Adobe Analytics Connector provisioning](integrations/using/adobe-analytics-provisioning.md)
-     + Audience sharing {#audience-sharing}
-          + [Share audiences with [!DNL Adobe CX Enterprise]](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
-          + [Submit request to Adobe](integrations/using/submitting-request-to-adobe.md)
-          + [Configure shared audiences integration in [!DNL Adobe Campaign]](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
-          + {hide-from-toc} [Troubleshooting](integrations/using/integrations-troubleshooting.md)
-          + [Import and export audiences](integrations/using/importing-and-exporting-audiences.md)
-     + Asset sharing {#asset-sharing}
-          + [Share assets with [!DNL Adobe CX Enterprise]](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
-          + [Configure access to [!DNL Assets]](integrations/using/configuring-access-to-assets.md)
-          + [Insert a shared asset](integrations/using/inserting-a-shared-asset.md)
-     + Adobe Experience Manager {#adobe-experience-manager}
-          + [Configure the integration](integrations/using/configuring-the-integration.md)
-     + Adobe Target {#adobe-target}
-          + [Configure the integration with [!DNL Adobe Target]](integrations/using/configuring-the-integration-with-adobe-target.md)
+     + [Other v7 integration specificities](integrations/using/other-v7-specificities.md)
 + Integrate with social media {#integrating-with-social-media}
      + [About social marketing](social/using/about-social-marketing.md)
 + Technotes {#technotes}
