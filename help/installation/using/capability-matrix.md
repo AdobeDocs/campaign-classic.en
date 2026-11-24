@@ -39,8 +39,8 @@ The different hosting models are introduced [in this section](../../installation
 | Managing Mid-sourcing platform | On-demand | On-demand | Available | [Learn more](../../installation/using/mid-sourcing-server.md) |
 | Inbox rendering via Litmus | On-demand | On-demand | Available | [Learn more](../../delivery/using/inbox-rendering.md) |
 | Integrating with IMS (Adobe ID) | On-demand | On-demand | On-demand | [Learn more](../../integrations/using/about-adobe-id.md)                    |
-| Encrypting/Decrypting data for file transfers | On-demand | Available | Available | [Learn more](../../platform/using/unzip-decrypt.md) |
-| Zipping/Unzipping files | On-demand | Available | Available | [Learn more](../../platform/using/unzip-decrypt.md) |
+| Encrypting/Decrypting data for file transfers | On-demand | Available | Available | [Learn more](../../platform/using/import-and-export-data.md) |
+| Zipping/Unzipping files | On-demand | Available | Available | [Learn more](../../platform/using/import-and-export-data.md) |
 | Domain Name Delegation | On-demand | On-demand | Not available | [Learn more](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/setting-up-new-subdomain.html) |
 | Installing SpamAssassin | On-demand | Available | Available | [Learn more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/deliverability-management/spamassassin){target="_blank"} (Campaign v8 documentation) |
 | Accessing deliverability reports | Available | On-demand | Available | [Learn more](../../delivery/using/about-delivery-monitoring.md#deliverability-monitoring)|
