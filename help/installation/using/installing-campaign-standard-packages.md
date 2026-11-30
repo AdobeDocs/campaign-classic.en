@@ -219,7 +219,7 @@ The following table lists all Campaign built-in packages.
   </tr> 
   <tr> 
    <td> Adobe Experience Cloud Shared Audiences Integration<br /> </td> 
-   <td> Allows you to exchange and share audiences/segments with Adobe CX Enterprise solutions and apps. Requires IMS. <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">Learn More</a> <br /> </td> 
+   <td> Allows you to exchange and share audiences/segments with Adobe CX Enterprise solutions and apps. Requires IMS. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Learn More</a> (Campaign v8 documentation) <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
