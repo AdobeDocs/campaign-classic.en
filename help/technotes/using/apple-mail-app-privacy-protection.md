@@ -356,7 +356,7 @@ We strongly recommend that you preserve this data, for multiple reasons:
 
 * This data is retained by Adobe Campaign for a limited period. The retention period varies, depending on the configuration of your instance.
 
-    Check the setup of your instance. [Read more](../../platform/using/privacy-management.md#data-retention).
+    Check the setup of your instance. [Read more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}.
 
 * Aside from Apple's recent changes, you can use tracking data to add immense value to drive your audience's engagement.
 * Apple might bring further changes to their native Mail app and their Mail Privacy Protection feature. 
