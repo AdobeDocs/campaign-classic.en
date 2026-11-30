@@ -62,7 +62,7 @@ This program has three main goals:
 * **MID/RT** - Messages execution servers hosted on Adobe Cloud (MID for batch campaigns and RT for Real time unitary messages)
 * **Yearly Upgrade Program** - this program provides improved security, improved support, enhanced maintenance and stability. It also makes future upgrades easier and gives access to new capabilities in Campaign.  [Learn more](../../rn/using/rn-overview.md#yearly-upgrade).
 * **AWS** - Amazon Web Services (Amazon Public Cloud)
-* **SFTP** - Secured File Transfer Protocol. [Learn more](../../platform/using/sftp-server-usage.md).
+* **SFTP** - Secured File Transfer Protocol. [Learn more](../../platform/using/import-and-export-data.md).
 
 
 >[!NOTE]

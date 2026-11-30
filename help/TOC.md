@@ -38,16 +38,7 @@ nudge: false
      + Profile management {#profile-management}
           + [About profiles](platform/using/about-profiles.md)
           + [Update data](platform/using/updating-data.md)
-     + Import and export data {#importing-and-exporting-data}
-          + Create generic imports and exports {#generic-imports-exports}
-               + [Monitor jobs execution](platform/using/monitoring-jobs-execution.md)
-               + [Generic import samples](platform/using/import-operations-samples.md)
-          + Manage data encryption and compression {#managing-data-encryption-compression}
-               + [Unzip or decrypt a file before processing](platform/using/unzip-decrypt.md)
-               + [Zip or encrypt a file before processing](platform/using/zip-encrypt.md)
-          + Best practices and troubleshooting {#best-practices}
-               + [Import and export best practices](platform/using/import-export-best-practices.md)
-               + [SFTP server best practices and troubleshooting](platform/using/sftp-server-usage.md)
+     + [Import and export data](platform/using/import-and-export-data.md)
      + Permissions {#permissions}
           + [Get started with permissions](platform/using/access-management.md)
           + Native authentication (legacy) {#native}
