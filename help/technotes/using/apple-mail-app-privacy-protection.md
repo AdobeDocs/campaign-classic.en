@@ -168,7 +168,7 @@ This example shows a custom implementation in a single technical workflow.
 >
 >We strongly recommend that you test and validate this package in a non-production environment.
 
-Download the [sample package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) and install it. [Learn more](../../platform/using/working-with-data-packages.md#importing-packages).
+Download the [sample package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) and install it. [Learn more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (Campaign v8 documentation).
 
 After you have installed the package, you can access the workflow from the folder that contains the out-of-the-box technical workflows in your instance:
 
@@ -365,11 +365,11 @@ For all these reasons, we strongly recommend that you export this data as soon a
 
 #### How can I preserve tracking data?
 
-To preserve tracking data, you must export it from Adobe Campaign to your information system. [Read more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import){target="_blank"} (Campaign v8 documentation).
+To preserve tracking data, you must export it from Adobe Campaign to your information system. [Read more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Campaign v8 documentation).
 
 >[!IMPORTANT]
 >
->The following example focuses on the out-of-the-box `nms:Recipient` schema, which is the default profile schema. If you use additional custom target mappings that are attached to custom profiles, we recommend that you extend this export strategy to all the custom logs tables. [Read more](../../configuration/using/target-mapping.md).
+>The following example focuses on the out-of-the-box `nms:Recipient` schema, which is the default profile schema. If you use additional custom target mappings that are attached to custom profiles, we recommend that you extend this export strategy to all the custom logs tables. [Read more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (Campaign v8 documentation).
 
 ##### Principle
 

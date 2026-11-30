@@ -126,7 +126,7 @@ This integration requires:
 
 To configure this integration in Adobe Campaign, follow the steps below:
 
-1. Install the **[!UICONTROL Integration with the Adobe Experience Cloud]** built-in package. [Learn more](../../platform/using/working-with-data-packages.md#importing-packages)
+1. Install the **[!UICONTROL Integration with the Adobe Experience Cloud]** built-in package. [Learn more](../../platform/using/working-with-data-packages.md#installing-a-standard-package)
 
     This package gives you access to the shared assets via Digital Asset Manager.
 

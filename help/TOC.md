@@ -38,16 +38,7 @@ nudge: false
      + Profile management {#profile-management}
           + [About profiles](platform/using/about-profiles.md)
           + [Update data](platform/using/updating-data.md)
-     + Import and export data {#importing-and-exporting-data}
-          + Create generic imports and exports {#generic-imports-exports}
-               + [Monitor jobs execution](platform/using/monitoring-jobs-execution.md)
-               + [Generic import samples](platform/using/import-operations-samples.md)
-          + Manage data encryption and compression {#managing-data-encryption-compression}
-               + [Unzip or decrypt a file before processing](platform/using/unzip-decrypt.md)
-               + [Zip or encrypt a file before processing](platform/using/zip-encrypt.md)
-          + Best practices and troubleshooting {#best-practices}
-               + [Import and export best practices](platform/using/import-export-best-practices.md)
-               + [SFTP server best practices and troubleshooting](platform/using/sftp-server-usage.md)
+     + [Import and export data](platform/using/import-and-export-data.md)
      + Permissions {#permissions}
           + [Get started with permissions](platform/using/access-management.md)
           + Native authentication (legacy) {#native}
@@ -265,14 +256,6 @@ nudge: false
           + [Edit the Explorer hierarchy](configuration/using/edition.md)
      + Use a custom recipient table {#use-a-custom-recipient-table}
           + [About custom recipient table](configuration/using/about-custom-recipient-table.md)
-          + [Schema characteristics](configuration/using/schema-characteristics.md)
-          + [Target mapping](configuration/using/target-mapping.md)
-          + [Configuring the interface](configuration/using/configuring-the-interface.md)
-          + [Seed addresses](configuration/using/seed-addresses.md)
-          + [Creating filters](configuration/using/creating-filters.md)
-          + [Creating a profile list with a workflow](configuration/using/creating-a-profile-list-with-a-workflow.md)
-          + [Managing workflows](configuration/using/managing-workflows.md)
-          + [Managing reports](configuration/using/managing-reports.md)
      + Setting up web tracking {#setting-up-web-tracking}
           + [About web tracking](configuration/using/about-web-tracking.md)
           + [Web tracking mode](configuration/using/web-tracking-mode.md)
