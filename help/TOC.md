@@ -30,11 +30,9 @@ nudge: false
           + [Build upgrade](platform/using/faq-build-upgrade.md)
      + Privacy {#privacy}
           + [Privacy and consent](platform/using/privacy-and-recommendations.md)
-          + [Privacy management](platform/using/privacy-management.md)
           + Privacy requests {#privacy-requests}
                + [Create and manage Privacy requests](platform/using/privacy-requests-ui.md)
                + [Automatic Privacy request process](platform/using/privacy-requests-api.md)
-          + [Opt-out for the Sale of Personal Information](platform/using/privacy-requests-ccpa.md)
      + Profile management {#profile-management}
           + [About profiles](platform/using/about-profiles.md)
           + [Update data](platform/using/updating-data.md)
