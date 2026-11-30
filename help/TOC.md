@@ -256,14 +256,6 @@ nudge: false
           + [Edit the Explorer hierarchy](configuration/using/edition.md)
      + Use a custom recipient table {#use-a-custom-recipient-table}
           + [About custom recipient table](configuration/using/about-custom-recipient-table.md)
-          + [Schema characteristics](configuration/using/schema-characteristics.md)
-          + [Target mapping](configuration/using/target-mapping.md)
-          + [Configuring the interface](configuration/using/configuring-the-interface.md)
-          + [Seed addresses](configuration/using/seed-addresses.md)
-          + [Creating filters](configuration/using/creating-filters.md)
-          + [Creating a profile list with a workflow](configuration/using/creating-a-profile-list-with-a-workflow.md)
-          + [Managing workflows](configuration/using/managing-workflows.md)
-          + [Managing reports](configuration/using/managing-reports.md)
      + Setting up web tracking {#setting-up-web-tracking}
           + [About web tracking](configuration/using/about-web-tracking.md)
           + [Web tracking mode](configuration/using/web-tracking-mode.md)
