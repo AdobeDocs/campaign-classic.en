@@ -37,6 +37,7 @@ nudge: false
           + [About profiles](platform/using/about-profiles.md)
           + [Update data](platform/using/updating-data.md)
      + [Import and export data](platform/using/import-and-export-data.md)
+     + [Get started with reporting](reporting/using/about-reporting.md)
      + Permissions {#permissions}
           + [Get started with permissions](platform/using/access-management.md)
           + Native authentication (legacy) {#native}
@@ -341,30 +342,6 @@ nudge: false
           + [Modify the standard engine behavior](interaction/using/hooks.md)
           + [Distributed architectures](interaction/using/distributed-architectures.md)
           + [Data buffer configuration](installation/using/interaction-data-buffer.md)
-+ Design and share reports {#reporting}
-  + Get started with reporting {#reporting-in-adobe-campaign}
-     + [Best practices for reporting](reporting/using/best-practices.md)
-  + Access built-in reports {#accessing-built-in-reports}
-     + [About built-in reports](reporting/using/about-campaign-built-in-reports.md)
-  + Analyze populations {#analyzing-populations}
-     + [What is descriptive analysis](reporting/using/about-descriptive-analysis.md)
-     + [Create your first descriptive analysis report](reporting/using/using-the-descriptive-analysis-wizard.md)
-     + [Manage and configure your analysis report](reporting/using/processing-a-report.md)
-     + [Analysis reporting use cases](reporting/using/use-cases.md)
-  + Create new reports {#creating-new-reports}
-     + [Key steps to design a report](reporting/using/about-reports-creation-in-campaign.md)
-     + [Create a new report](reporting/using/creating-a-new-report.md)
-     + [Collect data to analyze](reporting/using/collecting-data-to-analyze.md)
-     + [Use the context](reporting/using/using-the-context.md)
-     + [Create a table](reporting/using/creating-a-table.md)
-     + [Create a chart](reporting/using/creating-a-chart.md)
-     + [Element layout](reporting/using/element-layout.md)
-     + [Define a conditional content](reporting/using/defining-a-conditional-content.md)
-     + [Advanced capabilities](reporting/using/advanced-functionalities.md)
-     + [Properties of the report](reporting/using/properties-of-the-report.md)
-     + [Configure access to the report](reporting/using/configuring-access-to-the-report.md)
-     + [Actions on reports](reporting/using/actions-on-reports.md)
-  + [Design reports with cubes](reporting/using/ac-cubes.md)
 + Integrate with [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
      + [Get started with Campaign integrations](integrations/using/about-campaign-integrations.md)
      + [Create your Adobe technical account](integrations/using/oauth-technical-account.md)
