@@ -131,7 +131,7 @@ This section lists features and capabilities that have been removed from Campaig
   </td>
   </tr>
    <td>Reporting<br></td>
-   <td><p>Following Adobe Flash Player EOL, the Gauge report and Chart rendering engine are no longer available. <a href="../../reporting/using/creating-a-new-report.md">Learn more</a></p>
+   <td><p>Following Adobe Flash Player EOL, the Gauge report and Chart rendering engine are no longer available. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Learn more</a></p>
   </tr>
   <tr>  
    <td>Fax channel<br></td>

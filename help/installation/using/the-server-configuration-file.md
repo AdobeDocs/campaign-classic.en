@@ -725,7 +725,7 @@ Here are the different parameters of the **ims** node. This is the configuration
 
 Here are the different parameters of the **javaScript** node. This is the configuration of the JavaScript interpreter.
 
-For additional information, refer to the [Reporting documentation](../../reporting/using/actions-on-reports.md#memory-allocation).
+For additional information, refer to the [Reporting documentation](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 
