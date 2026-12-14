@@ -43,8 +43,7 @@ nudge: false
           + Native authentication (legacy) {#native}
                + [Create and manage operators](platform/using/access-management-operators.md)
                + [Create and manage groups](platform/using/access-management-groups.md)
-     + CRM connectors {#connectors}
-          + [Get started with CRM Connectors](platform/using/crm-connectors.md)
+     + [CRM connectors](platform/using/crm-connectors.md)
 + Install and configure {#installing-campaign-classic}
      + Architecture principles {#architecture-and-hosting-models}
           + [General architecture](installation/using/general-architecture.md)
@@ -240,8 +239,7 @@ nudge: false
           + [Structure of a data schema](configuration/using/structure-of-a-data-schema.md)
           + [Regenerating schemas](configuration/using/regenerating-schemas.md)
           + [Examples of schemas edition](configuration/using/examples-of-schemas-edition.md)
-     + Input forms {#input-forms}
-          + [Edit forms](configuration/using/editing-forms.md)
+     + [Input forms](configuration/using/editing-forms.md)
      + API {#api}
           + [About web services](configuration/using/about-web-services.md)
           + [Web service calls](configuration/using/web-service-calls.md)
@@ -253,8 +251,7 @@ nudge: false
      + Navigation hierarchy {#navigation-hierarchy}
           + [Configure the Explorer hierarchy](configuration/using/configuration.md)
           + [Edit the Explorer hierarchy](configuration/using/edition.md)
-     + Use a custom recipient table {#use-a-custom-recipient-table}
-          + [About custom recipient table](configuration/using/about-custom-recipient-table.md)
+     + [Use a custom recipient table](configuration/using/about-custom-recipient-table.md)
      + Setting up web tracking {#setting-up-web-tracking}
           + [About web tracking](configuration/using/about-web-tracking.md)
           + [Web tracking mode](configuration/using/web-tracking-mode.md)
@@ -270,6 +267,7 @@ nudge: false
      + {hide-from-toc} [Delivery settings - HIDDEN](delivery/using/delivery-settings.md)
      + [Send emails](delivery/using/about-email-channel.md)
      + Send SMS {#sending-messages-on-mobiles}
+          + [About SMS messages](delivery/using/about-sms-channel.md)
           + Configure SMS channel {#sms-set-up}
                + [Configure SMS on a standalone instance](delivery/using/sms-set-up.md)
                + [Configure SMS on a mid-sourcing infrastructure](delivery/using/sms-set-up-mid.md)
@@ -280,28 +278,10 @@ nudge: false
      + Send push notifications {#sending-push-notifications}
           + {hide-from-toc} [Troubleshooting - HIDDEN](delivery/using/push-troubleshooting.md)
      + [Send direct mails](delivery/using/about-direct-mail-channel.md)
-     + Personalize deliveries {#personalizing-deliveries}
-          + [About personalization](delivery/using/about-personalization.md)
-     + Use seed addresses {#using-seed-addresses}
-          + [Use case: select seed addresses on criteria](delivery/using/use-case-selecting-seed-addresses-on-criteria.md)
-          + [Use case: configure the field substitution](delivery/using/use-case-configuring-the-field-substitution.md)
-     + A/B testing {#a-b-testing}
-          + [Get started with A/B testing](delivery/using/get-started-a-b-testing.md)
-          + [Configure A/B testing](delivery/using/configuring-a-b-testing.md)
-          + Use case {#use-case}
-               + [About this use case](delivery/using/a-b-testing-use-case.md)
-               + [Create a targeting workflow](delivery/using/a-b-testing-uc-targeting-workflow.md)
-               + [Configure population samples](delivery/using/a-b-testing-uc-population-samples.md)
-               + [Create the delivery templates](delivery/using/a-b-testing-uc-delivery-templates.md)
-               + [Configure the deliveries](delivery/using/a-b-testing-uc-configuring-deliveries.md)
-               + [Create the script](delivery/using/a-b-testing-uc-script.md)
-               + [Define the final delivery](delivery/using/a-b-testing-uc-final-delivery.md)
-               + [Start the workflow](delivery/using/a-b-testing-uc-start-workflow.md)
-               + [Analyze the result](delivery/using/a-b-testing-uc-analyzing.md)
-     + Services and subscriptions {#subscriptions-and-referrals}
-          + [About services and subscriptions](delivery/using/about-services-and-subscriptions.md)
-          + [Manage subscriptions](delivery/using/managing-subscriptions.md)
-          + [Viral and social marketing](delivery/using/viral-and-social-marketing.md)
+     + [Personalize deliveries](delivery/using/about-personalization.md)
+     + [Use seed addresses](delivery/using/about-seed-addresses.md)
+     + [A/B testing](delivery/using/about-a-b-testing.md)
+     + [Services and subscriptions](delivery/using/about-services-and-subscriptions.md)
      + Monitor deliveries {#monitoring-deliveries}
           + [Monitor delivery performance](delivery/using/about-delivery-monitoring.md)
           + [Track messages](delivery/using/about-message-tracking.md)
@@ -312,29 +292,17 @@ nudge: false
        + [What is deliverability](delivery/using/about-deliverability.md)
        + [Inbox rendering](delivery/using/inbox-rendering.md)
        + [Troubleshooting](delivery/using/deliverability-faq.md)
-     + Content management module {#content-management}
-       + [About content management](delivery/using/about-content-management.md)
-       + [Content manager resources and principles](delivery/using/content-manager-resources-and-principles.md)
-       + [Use case: creating content management](delivery/using/use-case-creating-content-management.md)
-       + [Data schemas](delivery/using/data-schemas.md)
-       + [Input forms](delivery/using/input-forms.md)
-       + [Formatting](delivery/using/formatting.md)
-       + [Publication templates](delivery/using/publication-templates.md)
-       + [Use a content template](delivery/using/using-a-content-template.md)
-       + [Enrich content](delivery/using/enriching-content.md)
-       + [Automate via workflows](delivery/using/automating-via-workflows.md)
+     + [Content management module](delivery/using/content-management-module.md)
 + Transactional Messaging {#transactional-messaging}
      + [Get started with transactional messaging](message-center/using/about-transactional-messaging.md)
      + Configure transactional messaging {#configure-transactional-messaging}
           + [Transactional messaging architecture](message-center/using/transactional-messaging-architecture.md)
           + [Configure instances](message-center/using/configuring-instances.md)
           + [Additional configurations](message-center/using/additional-configurations.md)
-     + Message templates {#message-templates}
-          + [Test message templates](message-center/using/testing-message-templates.md)
+     + [Message templates](message-center/using/testing-message-templates.md)
      + [Use case](message-center/using/transactional-email-with-attachments.md)
 + Manage Offers {#managing-offers}
-     + Get started with Interaction {#interaction-overview}
-          + [Interaction and offer management](interaction/using/interaction-and-offer-management.md)
+     + [Get started with Interaction](interaction/using/interaction-and-offer-management.md)
      + Advanced parameters {#advanced-parameters}
           + [Use advanced parameters](interaction/using/using-advanced-parameters.md)
           + [Additional data](interaction/using/additional-data.md)
@@ -353,8 +321,7 @@ nudge: false
           + [Get started with Adobe Analytics Connector](integrations/using/gs-aa.md)
           + [Adobe Analytics Connector provisioning](integrations/using/adobe-analytics-provisioning.md)
      + [Other v7 integration specificities](integrations/using/other-v7-specificities.md)
-+ Integrate with social media {#integrating-with-social-media}
-     + [About social marketing](social/using/about-social-marketing.md)
++ [Integrate with social media](social/using/about-social-marketing.md)
 + Technotes {#technotes}
      + [Hardware sizing recommendations](technotes/using/hardware-sizing.md)
      + [Send with the Enhanced MTA](delivery/using/sending-with-enhanced-mta.md)

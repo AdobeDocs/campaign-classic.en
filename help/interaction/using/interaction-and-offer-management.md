@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Interaction and offer management
+title: Get started with Interaction
 description: Learn how to send the best offers to your contacts based on eligibility rules
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -23,9 +23,7 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 ---
-# Interaction and offer management{#interaction-and-offer-management}
-
-
+# Get started with Interaction{#interaction-and-offer-management}
 
 Interaction lets you respond in real time during an interaction with a given contact (a customer or target) by making them a single or several adapted offers. For example, these can be simple communication messages, special offers on one or several products or a service.
 

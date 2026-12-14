@@ -53,7 +53,7 @@ topic_v2:
 >
 >This page documents **Campaign Classic v7-specific configuration** for bounce mail and quarantine management in hybrid and on-premise deployments.
 
-## Understanding delivery failures
+## Understanding delivery failures {#understanding-delivery-failures}
 
 For common delivery failure concepts, error types, and troubleshooting guidance, refer to the [Campaign v8 Understanding delivery failures documentation](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}.
 
@@ -139,7 +139,7 @@ For on-premise installations, the MTA applies a single **Domain management** rul
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * You can choose whether or not to activate certain identification standards and encryption keys to check the domain name, such as **Sender ID**, **DomainKeys**, **DKIM**, and **S/MIME**.
-* The **SMTP relay** parameters let you configure the IP address and port of a relay server for a particular domain. For more on this, refer to [this section](../../installation/using/configuring-campaign-server.md#smtp-relay).
+* The **SMTP relay** parameters let you configure the IP address and port of a relay server for a particular domain. For more on this, refer to [this section](../../installation/using/configuring-campaign-server.md).
 
 If your messages display **[!UICONTROL on behalf of]** in the sender address, make sure not to sign emails with **Sender ID**, which is the obsoleted proprietary email authentication standard from Microsoft. If the **[!UICONTROL Sender ID]** option is enabled, uncheck the corresponding box and contact [Adobe Customer Care](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html). Your deliverability will not be impacted.
 

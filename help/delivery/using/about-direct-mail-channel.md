@@ -63,15 +63,15 @@ To learn more about direct mail channel, refer to the [Campaign v8 documentation
 Learn the key steps related to email delivery creation and audience definition **in the Campaign v8 documentation**:
 
 * [Create a direct email delivery](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#creating-a-direct-mail-delivery){target="_blank"}: Learn about the different steps needed to create a direct mail delivery.
-* [Define the direct mail audience](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#creating-a-direct-mail-delivery#defining-the-direct-mail-audience){target="_blank"}: Learn how to define the audience for your direct mail delivery by identifying the targeted profiles. 
-* [Define the direct mail content](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#creating-a-direct-mail-delivery#defining-the-direct-mail-content){target="_blank"}: Learn how to define the content of your direct mail delivery, including the personalization elements and data fields.
+* [Define the direct mail audience](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-audience){target="_blank"}: Learn how to define the audience for your direct mail delivery by identifying the targeted profiles. 
+* [Define the direct mail content](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-content){target="_blank"}: Learn how to define the content of your direct mail delivery, including the personalization elements and data fields.
 
 >[!TAB Direct mail validation and send]
 
 Refer to these pages to learn how to validate and send your direct mail delivery **in the Campaign v8 documentation**:
 
-* [Validate the delivery](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#creating-a-direct-mail-delivery#validating){target="_blank"}: Learn how to check the result of the analysis and the content of the output file.
-* [Send the delivery](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#creating-a-direct-mail-delivery#start-delivery){target="_blank"}: Learn how to send your direct mail delivery by generating the extraction file.
+* [Validate the delivery](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#validating){target="_blank"}: Learn how to check the result of the analysis and the content of the output file.
+* [Send the delivery](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#start-delivery){target="_blank"}: Learn how to send your direct mail delivery by generating the extraction file.
 
 
 

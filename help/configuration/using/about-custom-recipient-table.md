@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: About custom recipient table
+title: Use a custom recipient table
 description: About custom recipient table
 feature: Configuration, Custom Resources
 role: User, Developer

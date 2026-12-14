@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Test transactional message templates
+title: Message templates
 description: Learn how to manage seed addresses in transactional messages in order to preview and test them in Adobe Campaign Classic
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -27,7 +27,7 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 ---
-# Test transactional message templates {#testing-message-templates}
+# Message templates{#testing-message-templates}
 
 Once your [message template](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"} (Campaign v8 documentation) is ready, follow the steps below to preview and test it.
 

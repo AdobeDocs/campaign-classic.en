@@ -107,8 +107,8 @@ In Adobe Campaign Classic, **Deliverability monitoring** is managed by the **[!U
 **For on-premise installations**, here are some additional guidelines on deliverability monitoring:
 
 * Regularly check the [delivery throughput](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"} (Campaign v8 documentation) for the whole platform to verify whether it is consistent with the original set-up.
-* Check that [retries](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure) are set up correctly (30 minutes for retry period and more than 20 retries) in delivery templates.
-* Regularly verify that the [bounce](delivery-failures-quarantine.md#bounce-mail-management) mailbox is accessible and that the account is not about to expire.
+* Check that [retries](communication-channels.md) are set up correctly (30 minutes for retry period and more than 20 retries) in delivery templates.
+* Regularly verify that the [bounce](delivery-failures-quarantine.md#bounce-mail-config) mailbox is accessible and that the account is not about to expire.
 * Check each delivery throughput, accessible from the [delivery dashboard](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}, to make sure that it is consistent with the delivery content's validity (e.g. 'flash sales' should be delivered in minutes, not days).
 * When using waves, verify that each wave has enough time to finish before the next one is triggered.
 * Check that the number of errors and new [quarantines](delivery-failures-quarantine.md) are consistent with other deliveries.
@@ -118,7 +118,7 @@ In Adobe Campaign Classic, **Deliverability monitoring** is managed by the **[!U
 
 Specific actions can be performed when encountering issues with deliveries on **hybrid/on-premise deployments**:
 
-* [Deliverability issues](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [Deliverability issues](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [Image display issues](../../production/using/image-display-issues.md)
 * [Delivery performance issues](delivery-performance-troubleshooting.md)
 * [Temporary files issues](../../production/using/temporary-files.md) - *on-premise customers only*

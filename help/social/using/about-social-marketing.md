@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: About social marketing
+title: Integrate with social media
 description: Learn how to use Campaign to interact with customers via Twitter
 feature: Social Marketing
 audience: social
@@ -24,7 +24,7 @@ subfeature_v2:
   - id: c35aa8ae-39a1-5077-a11b-97cb512e4004
     internal-label: Social Marketing
 ---
-# About social marketing{#about-social-marketing}
+# Integrate with social media{#about-social-marketing}
 
 The **Managing social networks** (Social Marketing) application designed for managing social networks lets you interact with customers and prospects via X (formerly known as Twitter).
 
