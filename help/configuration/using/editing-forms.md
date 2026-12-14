@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Edit forms
+title: Input forms
 description: Edit forms
 feature: Configuration
 role: Developer
@@ -31,8 +31,7 @@ topic_v2:
     internal-label: Administration
 ---
 
-# Edit forms{#editing-forms}
-
+# Input forms{#editing-forms}
 Marketers and operators use input forms to create, modify, and preview records. Forms show a visual representation of information.
 
 >[!NOTE]

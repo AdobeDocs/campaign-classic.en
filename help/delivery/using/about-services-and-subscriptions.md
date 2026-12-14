@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: About services and subscriptions
+title: Services and subscriptions
 description: Get started with services and subscriptions in Adobe Campaign
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -36,12 +35,30 @@ role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 ---
-# About services and subscriptions{#about-services-and-subscriptions}
+# Services and subscriptions{#about-services-and-subscriptions}
 
-Adobe Campaign enables you to create and administer information services such as newsletters and to manage the subscriptions to these services. Several services can be defined in parallel, for example: specialist newsletters for certain product categories, themes or areas of a web site, subscriptions to various types of alert messages and real-time notifications. Refer to [Manage subscriptions](managing-subscriptions.md).
-
-You can also enable your delivery recipients to share them with members of their social or professional network. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages. For more on this, refer to [Viral and social marketing](viral-and-social-marketing.md).
+Adobe Campaign enables you to create and administer information services such as newsletters and to manage the subscriptions to these services. Several services can be defined in parallel, for example: specialist newsletters for certain product categories, themes or areas of a web site, subscriptions to various types of alert messages and real-time notifications.
 
 >[!NOTE]
 >
->This functionality comes as standard with Adobe Campaign. The optional application, Social Marketing, lets you contact your customers and prospects via Facebook and X (formerly known as Twitter).
+>As part of the transition from Campaign v7 to v8, the Campaign Classic documentation set has been streamlined and reorganized. Common features are now available exclusively in the Campaign v8 documentation set.
+
+>[!BEGINTABS]
+
+>[!TAB Services and subscriptions documentation] 
+
+To learn more about services and subscriptions, refer to the [Campaign v8 documentation](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+
+
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB Subscriptions and sharing]
+
+Learn how to manage services, subscriptions and the sharing of your deliveries **in the Campaign v8 documentation**:
+
+* [Manage subscriptions](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: Create and administer information services and manage subscriptions.
+* [Viral and social marketing](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: Let recipients share your deliveries with their network, and track the sharing.
+
+
+>[!ENDTABS]

@@ -154,7 +154,7 @@ The following table lists all Campaign built-in packages.
   </tr> 
   <tr> 
    <td> Content Manager<br /> </td> 
-   <td> Creates recurrent newsletters or website then validate and publish your messages. <a href="../../delivery/using/about-content-management.md">Learn More</a> <br /> </td> 
+   <td> Creates recurrent newsletters or website then validate and publish your messages. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Learn More</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 
