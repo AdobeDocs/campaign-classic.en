@@ -25,6 +25,7 @@ subfeature_v2:
     internal-label: Social Marketing
 ---
 # Integrate with social media{#about-social-marketing}
+
 The **Managing social networks** (Social Marketing) application designed for managing social networks lets you interact with customers and prospects via X (formerly known as Twitter).
 
 Learn key steps to integrate Campaign and X in [Campaign v8 documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-tw.html){target="_blank"}.

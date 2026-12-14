@@ -40,6 +40,7 @@ topic_v2:
     internal-label: Data integration
 ---
 # CRM connectors{#crm-connectors}
+
 ## Get started with CRM connectors {#about-crm-connectors}
 
 Adobe Campaign provides various CRM connectors for linking your Adobe Campaign platform to your third-party systems. These CRM connectors enable you to synchronize contacts, accounts, purchases, etc. They make for easy integration of your application with various third-party and business applications.

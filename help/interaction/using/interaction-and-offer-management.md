@@ -24,6 +24,7 @@ topic_v2:
     internal-label: Customer experience
 ---
 # Get started with Interaction{#interaction-and-offer-management}
+
 Interaction lets you respond in real time during an interaction with a given contact (a customer or target) by making them a single or several adapted offers. For example, these can be simple communication messages, special offers on one or several products or a service.
 
 Offers are sent to contacts via an inbound (website or call center) or outbound (email delivery, direct mail or SMS within a marketing campaign) contact.

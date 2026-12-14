@@ -36,6 +36,7 @@ topic_v2:
 ---
 
 # Use a custom recipient table{#about-custom-recipient-table}
+
 Adobe Campaign offers a built-in recipient table to which out-of-the-box functions and processes are linked. If this table does not fit your data model, you can use a custom (or external) recipient table, which lets Campaign process data from an external database as a set of profiles for deliveries.
 
 >[!NOTE]

@@ -28,6 +28,7 @@ topic_v2:
     internal-label: Personalization
 ---
 # Message templates{#testing-message-templates}
+
 Once your [message template](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"} (Campaign v8 documentation) is ready, follow the steps below to preview and test it.
 
 >[!NOTE]

@@ -32,6 +32,7 @@ topic_v2:
 ---
 
 # Input forms{#editing-forms}
+
 Marketers and operators use input forms to create, modify, and preview records. Forms show a visual representation of information.
 
 >[!NOTE]
